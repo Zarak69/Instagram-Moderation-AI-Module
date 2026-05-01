@@ -1,0 +1,25 @@
+
+
+
+
+├── backend/
+│   ├── routers/             # API Endpoints (Moderation, Voice, Visual, Fraud)
+│   ├── services/            # WebSocket & Redis Queue management
+│   ├── models.py            # PostgreSQL Schemas (Users, Logs, Violations)
+│   └── main.py              # Application Entry Point
+├── ai_engine/
+│   ├── moderator.py         # Multilingual Transformer Pipelines
+│   ├── voice_processor.py   # OpenAI Whisper Transcription
+│   ├── image_gen.py         # Stable Diffusion / DALL-E Wrapper
+│   └── fraud_detector.py    # IsolationForest for Bot Detection
+├── frontend/
+│   ├── src/components/      # Dashboard, VoiceController, ImageCanvas
+│   ├── src/hooks/           # useWebSockets for real-time updates
+│   └── tailwind.config.js   # Styling configuration
+├── docker-compose.yml       # Containerization (API, Web, Redis, DB)
+└── requirements.txt         # Backend dependencies
+
+
+
+
+
